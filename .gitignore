@@ -4,3 +4,4 @@
 # What folders to skip ?
 bin/
 obj/
+.vs/
