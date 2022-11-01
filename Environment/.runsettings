@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<RunSettings>
+	<!-- Configuration options for the test run -->
+	<RunConfiguration>
+		<ResultsDirectory>.\TestResults</ResultsDirectory>
+	</RunConfiguration>
+	<!-- Configuration options for Data Collectors -->
+	<!-- COMMENTED OUT TO HANDLE A LOCAL RECORDER FOR BETTER QUALITY
+	<DataCollectionRunSettings>
+		<DataCollectors>
+			  Video recorder enabled 
+			<DataCollector uri="datacollector://microsoft/VideoRecorder/1.0" 
+					friendlyName="Video Recorder"
+					assemblyQualifiedName="Microsoft.VisualStudio.TestTools.DataCollection.VideoRecorder.VideoRecorderDataCollector, Microsoft.VisualStudio.TestTools.DataCollection.VideoRecorder, Version=15.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+				<Configuration>
+					<MediaRecorder sendRecordedMediaForPassedTestCase="true" xmlns="">
+						<ScreenCaptureVideo bitRate="8192" frameRate="24" quality="50"/>
+					</MediaRecorder>
+				</Configuration>
+			</DataCollector>
+		</DataCollectors>
+	</DataCollectionRunSettings> -->
+	<!-- Configuration options for NUnit -->
+	<NUnit>
+		<WorkDirectory>.\</WorkDirectory>
+		<TestOutputXml>.\TestResults</TestOutputXml>
+		<InternalTraceLevel>Verbose</InternalTraceLevel>
+		<Verbosity>5</Verbosity>
+		<ConsoleOut>1</ConsoleOut>
+		<ShowInternalProperties>true</ShowInternalProperties>
+		<DefaultTestNamePattern>{c}.{m}{a}</DefaultTestNamePattern>
+		<DumpXmlTestDiscovery>false</DumpXmlTestDiscovery>
+		<DumpXmlTestResults>false</DumpXmlTestResults>
+	</NUnit>
+	<!-- Configuration options for MSTest -->
+	<MSTest>
+		<MapInconclusiveToFailed>False</MapInconclusiveToFailed> <!-- In case a test has the status Warning, it should not be defaulted to Failed. -->
+	</MSTest>
+</RunSettings>

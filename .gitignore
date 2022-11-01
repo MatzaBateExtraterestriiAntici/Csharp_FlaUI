@@ -1,0 +1,6 @@
+﻿# What files to skip ?
+#.gitignore
+
+# What folders to skip ?
+bin/
+obj/
